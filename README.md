@@ -9,6 +9,8 @@ Adversarial, evidence-grounded GTM and positioning auditor for early-stage found
 
 The preloaded demo is completely offline: **no paid APIs, no network calls**.
 
+![Redline GTM demo walkthrough](redline_gtm_demo.gif)
+
 ## Architecture
 
 ```mermaid
