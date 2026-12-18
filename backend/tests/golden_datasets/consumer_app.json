@@ -1,0 +1,61 @@
+{
+  "name": "HabitLoop — Consumer habit app teardown",
+  "category": "consumer_app",
+  "description": "Teardown for a consumer habit tracker facing a social-challenge incumbent and a bundled wellness app, with heavy-negative app-store VoC plus a positive HabitLoop review.",
+  "startup": {
+    "role": "startup",
+    "name": "HabitLoop",
+    "page_type": "landing",
+    "raw_text": "HabitLoop — Habit tracking for busy professionals\n\nHabitLoop is an intuitive habit tracking app for busy professionals who want to build routines without spreadsheet trackers. Users create their first routine and log their first 3 habits in under 4 minutes.\n\nHabitLoop users complete 63% more weekly check-ins than users of generic habit trackers, according to a 2025 benchmark of 240,000 active users. The Today view shows a 7-day streak calendar and sends a reminder at the user's chosen time.\n\nPricing is $6.99/month for Plus and $12.99/month for Family, billed monthly with a 14-day free trial and no ads. A 2-minute in-app paywall preview shows the full annual cost before subscribing.\n\nHabitLoop is SOC 2 Type II certified and GDPR-ready, with encrypted journal entries and app-lock privacy controls on every plan. Account deletion requests complete within 24 hours through an in-app privacy center.\n\nUsers report saving 5 hours per month on planning and maintaining a 41-day average streak after 90 days. The home screen includes 6 curated challenge templates and a progress widget with one-tap check-ins.\n\nHabitLoop is the world's most delightful and seamless habit app with a modern, beautiful design."
+  },
+  "competitors": [
+    {
+      "role": "competitor",
+      "name": "Streakly",
+      "page_type": "pricing",
+      "raw_text": "Streakly — Habit tracker with social challenges\n\nStreakly claims to be the most popular habit tracker, but reviewers report that its simple design lacks advanced planning.\n\nStreakly Pro costs $9.99/month or $59.99/year, and advanced stats require the Pro plan. The free plan is limited to 3 habits and includes ads that cannot be removed without upgrading.\n\nStreakly is basic compared with dedicated routine apps: reminders are manual and widgets are missing on Android. Sync is slow when users switch devices, and support takes days to answer email complaints.\n\nPremium templates and custom challenges are locked behind the Pro tier, and family sharing requires a separate add-on."
+    },
+    {
+      "role": "competitor",
+      "name": "MindMate",
+      "page_type": "pricing",
+      "raw_text": "MindMate — Meditation and habit app bundle\n\nMindMate is the world's #1 wellness app for mindfulness and habit streaks, trusted by enterprises and consumers alike.\n\nMindMate pricing is $14.99/month with an annual contract and a minimum of 2 users per household, and the habit module is an add-on to the core meditation subscription.\n\nMindMate is powerful once configured, but configuration-heavy: creating a habit routine requires manual setup and calendar workarounds. Offline mode is limited and reminders are missing on the basic plan.\n\nCompliance reports are available under NDA, and enterprise procurement teams usually ask for more detailed evidence before approval."
+    }
+  ],
+  "voc_sources": [
+    {
+      "role": "voc",
+      "name": "App Store Reviews — Streakly and MindMate",
+      "page_type": "reviews",
+      "raw_text": "App store review snippets for Streakly and MindMate\n\nUsers complain that Streakly sync is slow and notifications are broken after updates. The free plan is limited to 3 habits and ads cannot be removed, so users feel frustrated and disappointed. Support takes days to answer problems, and the subscription is expensive for families. Several users cancelled and asked for refunds after data loss issues."
+    },
+    {
+      "role": "voc",
+      "name": "App Store Reviews — HabitLoop",
+      "page_type": "reviews",
+      "raw_text": "App store review snippets for HabitLoop\n\nReview: HabitLoop is easy to use and the streak calendar is great. I love the simple widgets, and setup took only 4 minutes. Our team recommends it for busy professionals."
+    }
+  ],
+  "expected": {
+    "expected_min_claims": 9,
+    "expected_min_gaps": 7,
+    "expected_angle_count": 4,
+    "expected_bias_disclosure": true,
+    "expected_bias_keywords": [
+      "skewed heavily negative"
+    ],
+    "expected_unverified_claims_disclosure": true,
+    "must_have_categories": [
+      "speed",
+      "cost",
+      "compliance",
+      "roi",
+      "ux"
+    ],
+    "must_have_proof_levels": [
+      "Proven",
+      "Vague",
+      "Unbacked"
+    ]
+  }
+}

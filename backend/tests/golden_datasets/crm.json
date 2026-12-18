@@ -1,0 +1,61 @@
+{
+  "name": "Relay CRM — B2B CRM teardown",
+  "category": "crm",
+  "description": "Adversarial positioning teardown for a lean B2B CRM startup against an enterprise suite and a lightweight SMB challenger, with heavy-negative competitor VoC.",
+  "startup": {
+    "role": "startup",
+    "name": "Relay CRM",
+    "page_type": "landing",
+    "raw_text": "Relay CRM — Revenue clarity for lean B2B sales teams\n\nRelay CRM is the revenue workspace built for lean B2B sales teams that want clean pipelines without a six-month implementation. Every Relay CRM customer goes live through a guided 14-day deployment that imports contacts, deals, and activity history on day one.\n\nTeams using Relay CRM report a 41% faster pipeline review than teams on legacy CRM suites, according to a 2024 benchmark of 120 sales teams with 10 to 200 reps. Monday forecast meetings drop from 90 minutes to 45 minutes, and every open deal carries a next step, a risk flag, and a dated close plan.\n\nPricing is transparent at $29/user/month for Growth and $59/user/month for Scale, billed annually with no per-record fees and no onboarding surcharge. A 15-minute pricing calculator shows the full annual cost before you sign.\n\nRelay CRM is SOC 2 Type II certified and GDPR-ready, with a public trust center, annual penetration testing, and role-based access controls on every plan. Security reviews that usually take six weeks close in days because our SOC 2 report and questionnaire pack are ready under NDA.\n\nCustomers report a median 7 hours per rep per month saved on CRM administration, and 93% of new customers complete their first forecast review within 30 days. Dashboards ship with 12 prebuilt pipeline views for rep risk, stage aging, and forecast variance.\n\nRelay CRM is the world's most intuitive, best-in-class revenue platform, built with enterprise-grade AI and a delightful user experience. Our platform is simple, modern, and seamless for every sales team."
+  },
+  "competitors": [
+    {
+      "role": "competitor",
+      "name": "Nimbus CRM",
+      "page_type": "pricing",
+      "raw_text": "Nimbus CRM — Enterprise pipeline platform overview\n\nNimbus CRM is the world's #1 AI-powered CRM for global enterprises, trusted by thousands of teams for best-in-class automation.\n\nNimbus CRM pricing starts at $35/user/month for Starter and rises to $150/user/month for Enterprise, and add-ons for advanced forecasting, sandboxes, and dedicated support are priced separately. Most mid-market customers report a 6 to 9 month implementation timeline with an average consultant rate above $210 per hour.\n\nCustomers report that Nimbus CRM is powerful once configured, but configuration-heavy: simple reporting changes take days and require a dedicated administrator. Total cost of ownership rises in year two as add-ons and admin headcount grow.\n\nNimbus CRM offers a 99.9% uptime SLA only on Enterprise plans, and SOC 2 Type II reports are available under NDA during vendor review. Procurement teams often ask for more detailed compliance evidence before approval."
+    },
+    {
+      "role": "competitor",
+      "name": "Orbit CRM",
+      "page_type": "pricing",
+      "raw_text": "Orbit CRM — Simple pipeline software for small teams\n\nOrbit CRM is the easy-to-use CRM with a visual pipeline, priced from $14/user/month for Essential and $49/user/month for Power, billed annually. A 14-day free trial is available, but there is no free plan.\n\nSetup is quick: reviewers say a small team can configure deal stages in one afternoon. Orbit CRM is simple by design, and that simplicity limits deeper reporting. Customers report that pipeline review relies on manual spreadsheet exports and forecasting is basic compared with enterprise suites.\n\nAdvanced permissions, custom roles, and SSO are limited to higher tiers. Reviewers on regulated teams say Orbit CRM's security documentation is a shared responsibility overview, but procurement teams often ask for more detailed compliance evidence. SOC 2 reporting is tied to the Enterprise plan."
+    }
+  ],
+  "voc_sources": [
+    {
+      "role": "voc",
+      "name": "G2 Reviews — Relay CRM",
+      "page_type": "reviews",
+      "raw_text": "G2-style review snippets for Relay CRM\n\nReview: Relay CRM deployment took 14 days and our team loves the dashboard. The 14-day rollout was easy and support was great. Our pipeline review is fast and the pricing is reliable."
+    },
+    {
+      "role": "voc",
+      "name": "G2 Reviews — Nimbus CRM and Orbit CRM",
+      "page_type": "reviews",
+      "raw_text": "G2-style review snippets for Nimbus CRM and Orbit CRM\n\nReviewers say Nimbus CRM is expensive and slow: implementation took 7 months, reporting changes are frustrating, and the admin console is confusing. Billing issues and add-on fees have frustrated finance teams, and support has been disappointing when reports crash. Teams complain that contracts are limited and custom fields are missing. We cannot justify this platform for budget-conscious buyers.\n\nReview: Orbit CRM is affordable at first, but the Basic plan is limited and reporting is slow. Once records grow, custom reports crash and manual spreadsheet exports create problems every week. Support disappoints when sync issues appear, and there is no free plan. We cancelled after refund disputes."
+    }
+  ],
+  "expected": {
+    "expected_min_claims": 9,
+    "expected_min_gaps": 10,
+    "expected_angle_count": 4,
+    "expected_bias_disclosure": true,
+    "expected_bias_keywords": [
+      "skewed heavily negative"
+    ],
+    "expected_unverified_claims_disclosure": true,
+    "must_have_categories": [
+      "speed",
+      "cost",
+      "compliance",
+      "roi",
+      "ux"
+    ],
+    "must_have_proof_levels": [
+      "Proven",
+      "Vague",
+      "Unbacked"
+    ]
+  }
+}

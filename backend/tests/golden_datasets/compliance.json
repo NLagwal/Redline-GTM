@@ -1,0 +1,53 @@
+{
+  "name": "AuditGrid — Compliance automation teardown",
+  "category": "compliance",
+  "description": "Teardown for a startup compliance automation vendor against an enterprise GRC platform and a low-cost checklist tool, with mixed review sentiment.",
+  "startup": {
+    "role": "startup",
+    "name": "AuditGrid",
+    "page_type": "landing",
+    "raw_text": "AuditGrid — Compliance readiness for startup security teams\n\nAuditGrid automates SOC 2, ISO 27001, and HIPAA readiness for startup security teams. Most customers complete their first evidence collection in 5 days instead of 5 weeks.\n\nAuditGrid reduces audit preparation time by 71% for teams pursuing their first SOC 2 report, according to a 2025 study of 52 startups. The platform maps 180 controls to prebuilt policies and tracks every evidence request in a shared dashboard.\n\nPricing is $79/month for the Startup plan and $249/month for the Growth plan, billed annually with unlimited controls and no per-audit fees. Every plan includes a 14-day free trial with no credit card required.\n\nAuditGrid is SOC 2 Type II certified and GDPR-ready, with encrypted evidence storage, role-based access, and audit logs on every plan. A 30-minute onboarding call connects your cloud accounts and starts evidence collection automatically.\n\nCustomers report saving 9 hours per week per operations lead and cutting preparation work by 44%. The trust center shares 14 prebuilt policy templates and 6 role-based access reports.\n\nAuditGrid is the world's most trusted, seamless compliance platform with robust and innovative enterprise-grade security features."
+  },
+  "competitors": [
+    {
+      "role": "competitor",
+      "name": "VantaFlow",
+      "page_type": "pricing",
+      "raw_text": "VantaFlow — Compliance automation for enterprises\n\nVantaFlow is the world's #1 enterprise compliance platform, trusted by global enterprises for unmatched security automation.\n\nVantaFlow pricing starts at $399/month for the Standard plan and requires an annual contract with a minimum of 20 employees. Onboarding takes 6 weeks with a dedicated compliance consultant, and custom framework mapping is priced separately.\n\nVantaFlow is powerful once configured, but configuration-heavy: policy templates require manual edits and evidence collection depends on spreadsheet uploads. Vendor reviews are slow because reports are available only under NDA.\n\nVantaFlow lacks built-in HIPAA templates on lower tiers, and its trust center does not include penetration-testing summaries without an enterprise add-on."
+    },
+    {
+      "role": "competitor",
+      "name": "CertWise",
+      "page_type": "pricing",
+      "raw_text": "CertWise — Affordable compliance checklists\n\nCertWise is a simple and affordable compliance checklist tool for small teams, priced at $49/month with a 14-day free trial.\n\nCertWise is basic compared with enterprise compliance platforms: policy templates are generic and evidence tracking relies on manual spreadsheets. Audit logs are limited on the Starter plan, and role-based access controls are missing unless you buy the Growth add-on.\n\nCertWise requires a separate auditor review before SOC 2 reports are issued, and questionnaires are under NDA. Custom frameworks are missing, and there is no self-serve setup."
+    }
+  ],
+  "voc_sources": [
+    {
+      "role": "voc",
+      "name": "G2 Reviews — AuditGrid",
+      "page_type": "reviews",
+      "raw_text": "G2-style review snippets for AuditGrid\n\nReview: AuditGrid helped our startup prepare for SOC 2 quickly. The evidence dashboard is easy to use and support was great during our audit. Pricing is good for small teams. One complaint: some policy templates are generic and questionnaire automation is slow to update."
+    }
+  ],
+  "expected": {
+    "expected_min_claims": 9,
+    "expected_min_gaps": 7,
+    "expected_angle_count": 4,
+    "expected_bias_disclosure": false,
+    "expected_bias_keywords": [],
+    "expected_unverified_claims_disclosure": true,
+    "must_have_categories": [
+      "speed",
+      "cost",
+      "compliance",
+      "roi",
+      "ux"
+    ],
+    "must_have_proof_levels": [
+      "Proven",
+      "Vague",
+      "Unbacked"
+    ]
+  }
+}

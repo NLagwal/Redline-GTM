@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f4efe4;
+  background-image:
+    linear-gradient(rgba(27, 23, 19, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(27, 23, 19, 0.035) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: #1b1713;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: #f0b3ad;
+  color: #1b1713;
+}
+
+:focus-visible {
+  outline: 2px solid #b3261e;
+  outline-offset: 2px;
+}
+
+.on-ink :focus-visible {
+  outline-color: #f0b3ad;
+}
+
+@layer components {
+  .kicker {
+    @apply font-mono text-[11px] font-semibold uppercase tracking-[0.18em];
+  }
+
+  .field {
+    @apply w-full rounded-sm border border-ink/25 bg-paper-50 px-2.5 py-1.5 text-sm text-ink placeholder:text-ink-400;
+  }
+
+  .field:focus {
+    border-color: #b3261e;
+    box-shadow: 0 0 0 3px rgba(179, 38, 30, 0.16);
+  }
+
+  .field-dark {
+    @apply w-full rounded-sm border border-paper/25 bg-ink-950 px-2.5 py-1.5 text-sm text-paper-50 placeholder:text-ink-300;
+  }
+
+  .field-dark:focus {
+    border-color: #f0b3ad;
+    box-shadow: 0 0 0 3px rgba(240, 179, 173, 0.2);
+  }
+
+  .radio-card:has(input:focus-visible) {
+    outline: 2px solid #f0b3ad;
+    outline-offset: 2px;
+  }
+}
+
+/* Safe inline citation highlight: plain text wrapped in <mark>. */
+mark.quote-highlight {
+  background-color: #f6d99a;
+  color: #1b1713;
+  padding: 0 2px;
+  border-bottom: 2px solid #b3261e;
+  border-radius: 1px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+mark.quote-highlight-dark {
+  background-color: rgba(240, 179, 173, 0.28);
+  color: #fbf8f1;
+  padding: 0 2px;
+  border-bottom: 2px solid #f0b3ad;
+  border-radius: 1px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* Thin editorial scrollbars inside panes. */
+.pane-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(27, 23, 19, 0.35) transparent;
+}
+
+.pane-scroll-dark {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(251, 248, 241, 0.35) transparent;
+}
+
+.pane-scroll::-webkit-scrollbar,
+.pane-scroll-dark::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.pane-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(27, 23, 19, 0.28);
+  border-radius: 9999px;
+}
+
+.pane-scroll-dark::-webkit-scrollbar-thumb {
+  background-color: rgba(251, 248, 241, 0.28);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

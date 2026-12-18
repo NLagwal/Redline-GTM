@@ -1,0 +1,55 @@
+{
+  "name": "LedgerLite — Fintech reconciliation teardown",
+  "category": "fintech",
+  "description": "Teardown for a reconciliation automation startup facing an enterprise finance suite and a lightweight bookkeeping tool, with strongly negative finance-team VoC.",
+  "startup": {
+    "role": "startup",
+    "name": "LedgerLite",
+    "page_type": "landing",
+    "raw_text": "LedgerLite — Reconciliation automation for growing finance teams\n\nLedgerLite automates bank reconciliation for finance teams and cuts month-end close from 9 days to 3 days. Customers connect their first bank feed and reconcile their first statement in under 48 hours.\n\nFinance teams using LedgerLite cut manual reconciliation work by 64%, according to a 2025 benchmark of 85 mid-market finance teams. The matching engine auto-clears 88% of transactions on the first pass and flags exceptions with a complete audit log and role-based access controls.\n\nPricing is $39/account/month for Starter and $99/account/month for Growth, billed annually with unlimited bank connections and no per-transaction fees. A 10-minute ROI calculator estimates the exact payback period before you commit.\n\nLedgerLite is SOC 2 Type II certified and PCI DSS compliant, with encrypted bank tokens and role-based permissions on every plan. Security reviews close in 4 days because our audit log export and penetration-testing report are ready under NDA.\n\nCustomers report saving 11 hours per month per finance team and closing books 2 days earlier on average. The reconciliation dashboard includes 9 prebuilt exception views and real-time cash position tracking.\n\nLedgerLite is the most trusted, industry-leading reconciliation platform with a seamless and innovative finance experience."
+  },
+  "competitors": [
+    {
+      "role": "competitor",
+      "name": "FinScale",
+      "page_type": "pricing",
+      "raw_text": "FinScale — Enterprise finance reconciliation suite\n\nFinScale is the industry-leading reconciliation suite trusted by enterprises for unmatched accuracy and best-in-class controls.\n\nFinScale pricing starts at $120/account/month and requires an annual contract with a minimum of 10 accounts. Implementation takes 8 weeks with a dedicated consultant, and custom bank connectors are priced separately.\n\nFinScale is powerful once configured, but configuration-heavy: matching rules require manual setup and spreadsheet imports for exceptions. Real-time feeds are expensive and only available on the Enterprise tier.\n\nFinScale's SOC 2 report is available under NDA, but procurement teams often ask for more detailed compliance evidence before approval."
+    },
+    {
+      "role": "competitor",
+      "name": "TallyPro",
+      "page_type": "pricing",
+      "raw_text": "TallyPro — Simple bookkeeping and reconciliation for startups\n\nTallyPro is an easy and affordable bookkeeping tool for small startups, priced at $19/account/month with a 14-day free trial.\n\nTallyPro is basic compared with enterprise reconciliation platforms: it lacks multi-entity consolidation and audit logs are limited on lower tiers. Bank feeds are manual spreadsheets on the Starter plan, and reconciliation rules cannot be customized.\n\nAdvanced permissions and SSO are missing on the Growth plan, and support is slow when sync issues happen."
+    }
+  ],
+  "voc_sources": [
+    {
+      "role": "voc",
+      "name": "G2 Reviews — FinScale and TallyPro",
+      "page_type": "reviews",
+      "raw_text": "G2-style review snippets for FinScale and TallyPro\n\nFinance teams complain that FinScale implementation took 8 weeks and consultants billed $250 per hour. Matching rules are confusing and exceptions require manual spreadsheet imports every week. Support was slow to fix sync bugs, and the annual contract is expensive for small teams. Procurement asked for missing compliance evidence, which was frustrating. We cancelled and disputed the refund."
+    }
+  ],
+  "expected": {
+    "expected_min_claims": 9,
+    "expected_min_gaps": 7,
+    "expected_angle_count": 4,
+    "expected_bias_disclosure": true,
+    "expected_bias_keywords": [
+      "skewed heavily negative"
+    ],
+    "expected_unverified_claims_disclosure": true,
+    "must_have_categories": [
+      "speed",
+      "cost",
+      "compliance",
+      "roi",
+      "ux"
+    ],
+    "must_have_proof_levels": [
+      "Proven",
+      "Vague",
+      "Unbacked"
+    ]
+  }
+}

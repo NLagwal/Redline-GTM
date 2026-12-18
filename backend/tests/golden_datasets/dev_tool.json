@@ -1,0 +1,58 @@
+{
+  "name": "ForgeDeploy — Developer tooling teardown",
+  "category": "dev_tool",
+  "description": "Positioning teardown for a preview-environment startup facing an enterprise CI incumbent, a cheap SMB tool, and a sales-led release orchestrator, with mixed VoC sentiment.",
+  "startup": {
+    "role": "startup",
+    "name": "ForgeDeploy",
+    "page_type": "landing",
+    "raw_text": "ForgeDeploy — Preview environments for fast-moving engineering teams\n\nForgeDeploy is a deployment platform for engineering teams that ship multiple times per day. Teams connect a repository and launch an isolated preview environment in 90 seconds.\n\nForgeDeploy cuts pull-request review time by 38% for teams running 40 or more deployments per week, based on a 2025 benchmark of 64 engineering teams. The platform provisions 12 prebuilt CI workflows and 30 integrations so developers wait minutes instead of days for a review environment.\n\nPricing starts at $19/developer/month for Team and $49/developer/month for Scale, billed annually with no per-minute build fees. A 5-minute cost estimator shows the exact monthly bill before you connect a repository.\n\nForgeDeploy is SOC 2 Type II certified with role-based access controls, encrypted secrets, and audit logs on every plan. Security questionnaires close in 3 days because our trust center publishes penetration-testing summaries under NDA.\n\nDevelopers report saving 6 hours per week on environment setup, and 92% of teams ship their first preview deploy within 15 minutes. The dashboard shows every environment state in real time with 8 prebuilt views.\n\nForgeDeploy is the most powerful, seamless, developer-friendly platform with innovative AI-powered automation."
+  },
+  "competitors": [
+    {
+      "role": "competitor",
+      "name": "BuildGrid",
+      "page_type": "pricing",
+      "raw_text": "BuildGrid — CI and preview environments for growing engineering teams\n\nBuildGrid is the industry-leading continuous integration platform trusted by enterprises for best-in-class automation.\n\nBuildGrid pricing starts at $30/user/month for Team and $89/user/month for Business, billed annually, with dedicated support and enterprise SSO priced as add-ons. Setup is complex: most teams require a two-week implementation with a solutions consultant before the first pipeline runs.\n\nBuildGrid is powerful once configured, but configuration-heavy: manual pipeline configuration takes days and requires a platform admin. Preview environments are limited to the Business plan and require a separate contract.\n\nBuildGrid's compliance pack is available under NDA during procurement, and security teams usually ask for more detailed evidence before approval."
+    },
+    {
+      "role": "competitor",
+      "name": "StackPilot",
+      "page_type": "pricing",
+      "raw_text": "StackPilot — Deploy previews with one command\n\nStackPilot is a simple and affordable deployment tool for small startups, priced at $12/user/month for Hobby and $24/user/month for Team, billed monthly.\n\nStackPilot's preview environments are basic compared with enterprise platforms and rely on manual configuration files. The tool lacks built-in secrets management, and audit logs are missing on the Hobby plan.\n\nCustom domains require a paid add-on, and SSO is limited to the Enterprise tier. Support is slow to respond and documentation is generic boilerplate rather than detailed guides."
+    },
+    {
+      "role": "competitor",
+      "name": "ReleaseHub",
+      "page_type": "pricing",
+      "raw_text": "ReleaseHub — Release orchestration for mid-market teams\n\nReleaseHub is the world's most innovative release orchestration suite, trusted by mid-market enterprises for seamless deployments.\n\nReleaseHub plans start at $45/user/month with annual contracts and require a minimum of 25 seats. There is no free trial and no self-serve plan; every account starts with a sales demo and procurement review.\n\nReleaseHub requires a 10-day onboarding engagement with an implementation engineer before go-live. Integrations with popular CI tools are missing unless you buy the Enterprise add-on."
+    }
+  ],
+  "voc_sources": [
+    {
+      "role": "voc",
+      "name": "G2 Reviews — ForgeDeploy",
+      "page_type": "reviews",
+      "raw_text": "G2-style review snippets for ForgeDeploy\n\nReview: ForgeDeploy preview environments are fast and easy to use. Developers love that setup takes minutes, and the dashboard is great. We recommend it for small engineering teams. One complaint: documentation is thin and support can be slow during holidays."
+    }
+  ],
+  "expected": {
+    "expected_min_claims": 9,
+    "expected_min_gaps": 11,
+    "expected_angle_count": 4,
+    "expected_bias_disclosure": false,
+    "expected_bias_keywords": [],
+    "expected_unverified_claims_disclosure": true,
+    "must_have_categories": [
+      "speed",
+      "cost",
+      "compliance",
+      "ux"
+    ],
+    "must_have_proof_levels": [
+      "Proven",
+      "Vague",
+      "Unbacked"
+    ]
+  }
+}
